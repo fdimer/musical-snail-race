@@ -24,3 +24,7 @@ Levels are strings in `LEVELS` (`h` = 1/2, `q` = 1/4, `e` = 1/8, a space between
 The copy on the website is `beat-runner/app/index.html` in `fdimer/fdimer.github.io`; copy `index.html` there after a change.
 
 Built with Claude.
+
+## Licence
+
+Free for personal use. No commercial use, and no repackaging into other products, paid or free. See [LICENSE](LICENSE).
