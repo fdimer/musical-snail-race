@@ -27,4 +27,4 @@ Built with Claude.
 
 ## Licence
 
-Free for personal use. No commercial use, and no repackaging into other products, paid or free. See [LICENSE](LICENSE).
+Free for personal use, and for individual music teachers to use in their own lessons, paid or not. Schools and other organisations need authorisation or a licence first. No other commercial use, and no repackaging into other products, paid or free. See [LICENSE](LICENSE).
