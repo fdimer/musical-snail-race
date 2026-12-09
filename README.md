@@ -1,8 +1,8 @@
-# Beat Runner
+# Musical Snail Race
 
 A one-button musical platformer in Atari style. A snail runs left to right to a 4/4 metronome, and every platform is a note: 1/2, 1/4 or 1/8. The bottom third of the screen shows the rhythm as a real score.
 
-Play it: https://fdimer.github.io/beat-runner/app/
+Play it: https://fdimer.github.io/musical-snail-race/app/
 
 ## How to play
 
@@ -23,7 +23,7 @@ Everything is in `index.html`: plain HTML, CSS and JavaScript, no libraries or b
 
 Levels are strings in `LEVELS` (`h` = 1/2, `q` = 1/4, `e` = 1/8, a space between bars). `winFor` sets the timing window: 140 ms either side of a note, less at fast tempos. The clicks are all booked in advance on the audio clock, which also drives the movement and the judging.
 
-The copy on the website is `beat-runner/app/index.html` in `fdimer/fdimer.github.io`; copy `index.html` there after a change.
+The copy on the website is `musical-snail-race/app/index.html` in `fdimer/fdimer.github.io`; copy `index.html` there after a change.
 
 Built with Claude.
 
