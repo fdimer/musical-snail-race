@@ -1,43 +1,51 @@
-Musical Snail Race Personal Use Licence
+Musical Snail Race Licence
 
-Copyright (c) 2026 Felipe Dimer de Oliveira. All rights reserved except as granted below.
+Copyright (c) 2026 Felipe Dimer de Oliveira, trading as aWkward snail.
+All rights reserved except as granted below.
 
-1. What you may do
-   You may, free of charge and for your own personal, non-commercial purposes:
-   a. play and run Musical Snail Race;
-   b. read, copy and modify its code.
+The aim of this licence: anyone may play the game, learn from its code and
+build on it, as long as what they share stays free and open to others. What
+it rules out is copying the game to make money without giving anything back.
+
+1. What you may do, free of charge
+   a. Play and run Musical Snail Race.
+   b. Read, copy, study and modify its code, and use parts of it in your own
+      projects, under the conditions in section 3.
+   c. Publish a modified version, or a project that uses parts of it, under
+      the conditions in section 3.
 
 2. Music teachers and schools
-   a. An individual music teacher working for themselves may also use Beat
-      Runner, free of charge, in their own lessons, including paid lessons.
-      Their students may play it in those lessons and at home.
+   a. An individual music teacher working for themselves may use Musical
+      Snail Race in their own lessons, including paid lessons. Their students
+      may play it in those lessons and at home. This does not count as
+      commercial use.
    b. Schools and other organisations need written authorisation or a licence
       from the copyright holder first. This includes music schools, colleges,
       universities and tutoring companies, and lessons given on their behalf
       by teachers who work for them.
-   c. Section 3 still applies to teachers, except that using Musical Snail Race in
-      lessons under 2a does not count as commercial use.
 
-3. What you may not do
-   Without written permission from the copyright holder, you may not:
-   a. use Musical Snail Race, or any part or modified version of it, commercially.
-      This includes selling it, charging for access to it, showing it with
-      advertising, or using it in a business or a paid service;
-   b. repackage Musical Snail Race, or any part or modified version of it, into
-      another product, app, website or collection, whether paid or free;
-   c. publish or distribute copies or modified versions of it. You are
-      welcome to share links to the official page or repository. Forks on
-      GitHub, as allowed by GitHub's Terms of Service, are fine under this
-      same licence;
-   d. remove or change this notice in any copy.
+3. Conditions
+   Anything you publish under section 1 must:
+   a. be free of charge, with no advertising, no in-app purchases and no paid
+      access, and not be used in a business or paid service, except as
+      allowed for teachers in section 2a;
+   b. credit "Musical Snail Race by Felipe Dimer de Oliveira (aWkward snail)"
+      with a link to https://github.com/fdimer/musical-snail-race;
+   c. say clearly that it has been changed, and how;
+   d. use a different name, so it is not mistaken for the original;
+   e. include its source code and be released under this same licence, with
+      this notice kept intact.
 
-4. Ending
-   These permissions end if you break these terms.
+4. Anything else
+   Any other use, including any commercial use, needs written permission
+   from the copyright holder. Ask: fixings_wafer1f@icloud.com
 
-5. No warranty
-   Musical Snail Race is provided "as is", without warranty of any kind, express or
-   implied. To the extent the law allows, the copyright holder is not liable
-   for any claim, damages or other liability arising from it or its use.
-   Nothing here limits rights that the law does not allow to be limited.
+5. Ending
+   These permissions end for anyone who breaks these terms.
 
-For school licences or any other use, ask first: fixings_wafer1f@icloud.com
+6. No warranty
+   Musical Snail Race is provided "as is", without warranty of any kind,
+   express or implied. To the extent the law allows, the copyright holder is
+   not liable for any claim, damages or other liability arising from it or
+   its use. Nothing here limits rights that the law does not allow to be
+   limited.

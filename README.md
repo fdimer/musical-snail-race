@@ -1,8 +1,8 @@
 # Musical Snail Race
 
-A one-button musical platformer in Atari style. A snail runs left to right to a 4/4 metronome, and every platform is a note: 1/2, 1/4 or 1/8. The bottom third of the screen shows the rhythm as a real score.
+An aWkward snail game. A one-button musical platformer in Atari style: a snail runs left to right to a 4/4 metronome, and every platform is a note, 1/2, 1/4 or 1/8. The bottom third of the screen shows the rhythm as a real score.
 
-Play it: https://fdimer.github.io/musical-snail-race/app/
+Play it in your browser: https://fdimer.github.io/musical-snail-race/app/
 
 ## How to play
 
@@ -12,23 +12,19 @@ Press Play, listen to the four-beat count-in, then tap the screen (or press Spac
 
 - The power bar and the snail's shell fill over the current note. Green is strong enough to reach the next platform; white is exactly on the beat.
 - Jump too early and the jump falls short. The charge is spent, so that note is lost.
-- The beat never stops. After a fall the snail reappears on the next platform.
+- The beat never stops. After a fall the snail comes back, faded, on the next platform.
 - Hitting 80% of the notes clears a level. There are five levels, the last one random, and the tempo runs from 50 to 140 bpm.
 
 After each run you see your average timing error and its spread in ms.
 
 ## Code
 
-Everything is in `index.html`: plain HTML, CSS and JavaScript, no libraries or build step. Open it in a browser to run it.
-
-Levels are strings in `LEVELS` (`h` = 1/2, `q` = 1/4, `e` = 1/8, a space between bars). `winFor` sets the timing window: 140 ms either side of a note, less at fast tempos. The clicks are all booked in advance on the audio clock, which also drives the movement and the judging.
-
-The copy on the website is `musical-snail-race/app/index.html` in `fdimer/fdimer.github.io`; copy `index.html` there after a change.
-
-Built with Claude.
+Everything is in `index.html`: plain HTML, CSS and JavaScript, no libraries or build step. Open it in a browser to run it. `CLAUDE.md` explains how it works and how to release changes.
 
 ## Licence
 
-Free for personal use, and for individual music teachers to use in their own lessons, paid or not. Schools and other organisations need authorisation or a licence first. No other commercial use, and no repackaging into other products, paid or free. See [LICENSE](LICENSE).
+Free to play, learn from and build on. You may publish a changed version if it stays free, credits the original, uses a different name and keeps the same licence. Individual music teachers may use it in their own lessons, paid or not; schools and other organisations need authorisation or a licence first. No commercial use without permission. See [LICENSE](LICENSE).
 
-School licences and other permissions: fixings_wafer1f@icloud.com
+Permissions and school licences: fixings_wafer1f@icloud.com
+
+Built with Claude.
