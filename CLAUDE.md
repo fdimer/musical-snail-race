@@ -36,17 +36,25 @@ One file, `index.html`, plain HTML/CSS/JS, no libraries or build.
 
 - **Levels** are strings in `LEVELS`: `h` = 1/2, `q` = 1/4, `e` = 1/8, spaces between
   bars. Level 5 is random (`CELLS`). Platform height `k` sets the pitch (`PENTA`).
+  Level 6 is Frère Jacques (traditional, in F, French words): `FJ`, a tune like an opened
+  one (`[ticks, midi, syllable]`), given as the level's third entry. Clearing a level moves
+  on to the next, up to the last.
 - **Tunes from SimpleMusic** (`fdimer/SimpleMusic`, `.smusic` JSON: notes with Dur
   W/H/Q/E/S, Dot, Rest, Step = octave*7+letter, Acc; Beats; BeatTicks, 32 = whole note).
   "Open a SimpleMusic tune…" at the end of the level list reads one (`readTune`); the last 6
   are kept in `save.tunes` as `[ticks, midi or 0 for a rest]`, level id `'t'+id`, best scores
   under the same id. Real pitches sound; height `k` is the pitch scaled to 0..5.
+- **Words** (`Lyric` per note, trailing "-" when the word carries on; older sheets had
+  one `Lyrics` text, split one syllable per sung note as SimpleMusic does) are kept as the
+  tune's third value and drawn under the beat counts by `words()`: centred, squeezed
+  rather than touching, hyphen halfway to the next word. A sung tune on a narrow screen
+  shows one bar per score row (`per()`).
 - **`build(lev)`** turns a level or tune into `notes` (b onset and d length in clicks, nb next
   onset, f pitch) and score `marks` (notes split at bar lines into tied pieces, like
   SimpleMusic's own `buildUnits`, rests, rests filling the last bar). One click = the beat;
   a dotted beat (6/8) or notes closer than half a click switch to shorter clicks (`u`, in
   ticks). `B` clicks per bar, count-in `lead` = one bar (two if the bar is under 3 clicks),
-  `P` bars per score view (2, or 1 for bars over 4 clicks).
+  `per()` bars per score view (2, or 1 for bars over 4 clicks).
 - **Rests** are stretches of violet ground after a note: the power bar fills over note plus
   rest, so a strong tap in a rest spends the charge and loses the next note.
 - **Timing.** The jump happens on the note (jump on the beat, not land on it).
@@ -76,6 +84,5 @@ a test copy, never in the shipped file.
 
 ## Ideas not done yet
 
-A built-in level with a real tune (Frère Jacques fits); lyrics from SimpleMusic tunes
-under the score; a falling sound and a level-clear jingle; perfect/good/just-made-it
+A falling sound and a level-clear jingle; perfect/good/just-made-it
 ratings; fading the power bar out as the player improves; Store packaging.

@@ -13,11 +13,11 @@ Press Play, listen to the four-beat count-in, then tap the screen (or press Spac
 - The power bar and the snail's shell fill over the current note. Green is strong enough to reach the next platform; white is exactly on the beat.
 - Jump too early and the jump falls short. The charge is spent, so that note is lost.
 - The beat never stops. After a fall the snail comes back, faded, on the next platform.
-- Hitting 80% of the notes clears a level. There are five levels, the last one random, and the tempo runs from 50 to 140 bpm.
+- Hitting 80% of the notes clears a level. There are six levels: rhythms that get harder, a random shuffle, and Frère Jacques with its words under the score, and the tempo runs from 50 to 140 bpm.
 
 ## Your own tunes
 
-Write a tune in [SimpleMusic](https://fdimer.github.io/music-editor/), save it as a `.smusic` file, then pick "Open a SimpleMusic tune…" at the end of the level list. The tune becomes a level: you hear its real notes, and the platforms rise and fall with the melody. Whole notes, dotted notes, rests (don't jump: wait them out) and any time signature work. When a tune has sixteenth notes, or is in 6/8, each click counts a shorter note. The last six tunes stay in the list on your device; nothing is uploaded.
+Write a tune in [SimpleMusic](https://fdimer.github.io/music-editor/), save it as a `.smusic` file, then pick "Open a SimpleMusic tune…" at the end of the level list. The tune becomes a level: you hear its real notes, and the platforms rise and fall with the melody. Words written under the notes show under the score. Whole notes, dotted notes, rests (don't jump: wait them out) and any time signature work. When a tune has sixteenth notes, or is in 6/8, each click counts a shorter note. The last six tunes stay in the list on your device; nothing is uploaded.
 
 After each run you see your average timing error and its spread in ms.
 
