@@ -107,8 +107,8 @@ are off.
   `-Install` installs it for testing (Developer Mode). Output in `packaging\out\` (ignored).
 - `packaging\make-icon-master.py` draws `icon-master.png` (the pixel snail);
   `packaging\generate-icons.ps1` makes the tiles and `app.ico` from it.
-- **Before submitting:** reserve "Musical Snail Race" in Partner Center and copy its
-  Identity Name into `packaging\AppxManifest.xml` (it is a placeholder now). Price A$1.50.
+- Reserved in Partner Center: Store ID 9NX10RN3SB0H, Identity Name
+  `AkwardSnail.MusicalSnailRace` (already in `packaging\AppxManifest.xml`). Price A$1.50.
   Listing text drafts are in the local, uncommitted `Claude outputs/` folder.
 - After the Store release, list it on awkwardsnail.com.au with Store and source links, and
   update the project page.

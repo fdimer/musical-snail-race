@@ -1,10 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   MSIX manifest for Musical Snail Race.
-  NOT YET MATCHED TO PARTNER CENTER: reserve the name "Musical Snail Race" in Partner Center,
-  then copy Identity Name from Product management > Product identity, exactly as given
-  (it starts "AkwardSnail." without the "w"). Identity Publisher and PublisherDisplayName
-  are the aWkward Snail account's and are already right.
+  Identity Name, Publisher and PublisherDisplayName match Partner Center > Product identity
+  for "Musical Snail Race" (Store ID 9NX10RN3SB0H), copied exactly: the "AkwardSnail."
+  prefix has no "w" and must stay that way.
   pack.ps1 sets Identity Version from its -Version parameter.
 -->
 <Package
