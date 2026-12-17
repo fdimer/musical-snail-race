@@ -38,10 +38,12 @@ SIL OFL) is in `fonts/`, loaded from there: the game requests nothing from any o
 
 - **Levels** are strings in `LEVELS`: `h` = 1/2, `q` = 1/4, `e` = 1/8, spaces between
   bars. Level 5 is random (`CELLS`). Platform height `k` sets the pitch (`PENTA`).
-  Levels 6 to 13 are public-domain songs with their words (`SONGS`, written with `song()`:
+  Levels 6 to 17 are public-domain songs with their words (`SONGS`, written with `song()`:
   bars split by `|`, notes like `q.F#4` or `hr`, one syllable per sung note, `_` for none):
   Frère Jacques, Twinkle Twinkle, Mary Had a Little Lamb, London Bridge, Ode to Joy (German
-  words), Jingle Bells (chorus), Row Your Boat (6/8), Silent Night (3/4, first verse). Each
+  words), Jingle Bells (chorus), Row Your Boat (6/8), Silent Night (3/4, first verse),
+  This Old Man, Old MacDonald, When the Saints (starts off the beat), Amazing Grace (3/4).
+  New songs go at the end, so saved scores keep their level numbers. Each
   becomes a tune like an opened one, the level's third entry. Only add songs that are in the
   public domain in Australia (words too). Clearing a level moves on to the next, up to the last.
 - **Tunes from SimpleMusic** (`fdimer/SimpleMusic`, `.smusic` JSON: notes with Dur
