@@ -21,9 +21,15 @@ Write a tune in [SimpleMusic](https://fdimer.github.io/music-editor/), save it a
 
 After each run you see your average timing error and its spread in ms.
 
+Each note you catch is rated Perfect, Good or Just made it. When you clear a level with steady timing, its power bar fades a little, until you play by ear alone; it comes back if you struggle.
+
+## Windows app
+
+A Windows version for the Microsoft Store is on the way. It is the same game in a small window, and it works offline. Building it yourself: `desktop/MusicalSnailRace` (WPF, .NET 10, WebView2), packaged with `packaging/pack.ps1`.
+
 ## Code
 
-Everything is in `index.html`: plain HTML, CSS and JavaScript, no libraries or build step. Open it in a browser to run it. `CLAUDE.md` explains how it works and how to release changes.
+The game is `index.html`: plain HTML, CSS and JavaScript, no libraries or build step. Its pixel font, Press Start 2P (SIL Open Font Licence), is in `fonts/`. Open it in a browser to run it. `CLAUDE.md` explains how it works and how to release changes.
 
 ## Licence
 

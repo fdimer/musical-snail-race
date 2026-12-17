@@ -3,13 +3,14 @@
 <title>Musical Snail Race</title>
 <meta name="claude:search" content="A one-button musical platformer in Atari style. A pixel snail runs left to right over coloured columns whose lengths are note values, in time with a metronome; tunes written in SimpleMusic can be opened as levels. The lower third shows the rhythm as a real musical score with a moving playhead. A jump power bar fills over each note; jumping before it is charged falls short. A rhythm game and rhythm reading trainer from aWkward snail.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
 <style>
 /* VOICE: 1980 cartridge, blunt and cheerful
    IDEA: a cartridge game whose instruction sheet is real engraved music
    PICTURE: the running game itself, playing a demo until you press Play
    COLOUR AND TYPE: scanline sunset, blue/teal/yellow columns, white paper; Press Start 2P with Arial
    LAYOUT: title strip, game two thirds, score one third, controls under the thumb */
+/* Press Start 2P, SIL OFL 1.1 (fonts/OFL.txt): kept beside the game, so it loads nothing from elsewhere */
+@font-face{font-family:"Press Start 2P";src:url(fonts/PressStart2P-Regular.ttf) format("truetype");font-display:swap}
 :root{color-scheme:dark;--bg:#2a0d0b;--ink:#fff3e0;--hot:#f0e05a}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
@@ -53,7 +54,7 @@ header>div:first-child{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap
 #bpm{width:78px;text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
 #ctl #play{grid-column:1/-1;background:var(--hot);border-color:var(--hot);color:#2a0d0b;font-size:15px;min-height:50px}
 #tip{font-size:13px;text-align:center;margin:0;padding:0 14px 10px;color:#f1cdb4}
-#tip button{background:none;border:0;text-decoration:underline;padding:12px 6px;margin:-12px 0}
+#tip button{background:none;border:0;text-decoration:underline;padding:10px 6px;margin:-10px 0}
 @media(min-width:620px){#ctl{grid-template-columns:minmax(0,1fr) auto 170px}#ctl #play{grid-column:auto}}
 </style>
 <div id="ctl">

@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>MusicalSnailRace</RootNamespace>
+    <AssemblyName>MusicalSnailRace</AssemblyName>
+    <Product>Musical Snail Race</Product>
+    <Version>1.0.0</Version>
+    <!-- The pixel snail, made by packaging\generate-icons.ps1. -->
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <!-- English only: leave out .NET's translated messages so the Store doesn't
+         list languages the game doesn't support. -->
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Shows the game in Edge's WebView2, which is part of Windows. -->
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4314.35" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- The game itself: the same index.html as the browser version, and its font
+         (Press Start 2P, SIL OFL 1.1), packed into the app so it runs offline. -->
+    <Content Include="..\..\index.html" Link="game\index.html" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\fonts\*" Link="game\fonts\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\..\LICENSE" Link="LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

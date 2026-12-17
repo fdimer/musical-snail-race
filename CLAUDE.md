@@ -13,8 +13,9 @@ Formerly called Beat Runner (repo renamed from `fdimer/beat-runner`).
 | Project page | `musical-snail-race/index.html` in `fdimer/fdimer.github.io`, listed in its aWkward sn@ail section under Games |
 | Business site | listed under "games" on awkwardsnail.com.au (`AwkwardSnail/awkwardsnail.github.io`) |
 
-After changing `index.html` here, copy it to the played copy and push all three repos.
-Not in the Microsoft Store (yet): it is a free browser game.
+After changing `index.html` here, copy it and `fonts/` to the played copy and push all three repos.
+The browser game is free. A Windows version for the Microsoft Store (A$1.50) is built but not
+yet submitted; see "Windows app" below.
 
 ## Rules the game must keep
 
@@ -32,7 +33,8 @@ Not in the Microsoft Store (yet): it is a free browser game.
 
 ## How it works
 
-One file, `index.html`, plain HTML/CSS/JS, no libraries or build.
+One file, `index.html`, plain HTML/CSS/JS, no libraries or build. Its pixel font (Press Start 2P,
+SIL OFL) is in `fonts/`, loaded from there: the game requests nothing from any other site.
 
 - **Levels** are strings in `LEVELS`: `h` = 1/2, `q` = 1/4, `e` = 1/8, spaces between
   bars. Level 5 is random (`CELLS`). Platform height `k` sets the pitch (`PENTA`).
@@ -70,7 +72,14 @@ One file, `index.html`, plain HTML/CSS/JS, no libraries or build.
 - **Timing setup** (`setup`): 4 clicks to listen, 8 to tap; the median tap offset
   becomes `save.cal`. Runs automatically before the first game.
 - **Power bar** (`power`): fills over the current note; under 40% a stray tap is
-  harmless, above that an early tap spends the charge and the snail falls short.
+  harmless, above that an early tap spends the charge and the snail falls short. It fades
+  per level (`save.fade[lev]`, steps in `FADE`): a clear with 90%+ and spread within 45 ms
+  fades it a step, down to none; a run that doesn't clear brings it back a step. The demo
+  always shows it full.
+- **Ratings** (`rate`): Perfect within 35 ms (or 30% of the window at fast tempos), Good
+  within 65% of the window, else Just made it; counted on the end card.
+- **Sounds**: metronome clicks; each caught note plays its pitch; a miss slides softly down
+  from the platform's note (triangle wave); a cleared level plays a four-note jingle.
 - **Misses** (`miss`): the snail falls, comes back faded on the next platform; the
   beat never stops. 80% of notes clears a level.
 - **Drawing:** the game canvas uses blocky pixels but scrolls in real screen pixels;
@@ -85,7 +94,25 @@ double taps, a simulated device delay in the timing setup, a stuttering main
 thread) at 50, 80 and 140 bpm, and takes screenshots. Expose a debug hook only in
 a test copy, never in the shipped file.
 
+## Windows app (Microsoft Store)
+
+`desktop/MusicalSnailRace`: a WPF (.NET 10) window holding WebView2, which shows the same
+`index.html` and `fonts/`, copied into the app as `game/` at build time. They are served under
+the made-up host `game.musicalsnailrace`; every other request and navigation is refused, so
+the app is offline and collects nothing. Saved scores live in `%LOCALAPPDATA%\MusicalSnailRace`
+(inside the package's own storage once installed). Browser keys, context menu and dev tools
+are off.
+
+- `packaging\pack.ps1` builds the unsigned MSIX for Store upload (self-contained, x64);
+  `-Install` installs it for testing (Developer Mode). Output in `packaging\out\` (ignored).
+- `packaging\make-icon-master.py` draws `icon-master.png` (the pixel snail);
+  `packaging\generate-icons.ps1` makes the tiles and `app.ico` from it.
+- **Before submitting:** reserve "Musical Snail Race" in Partner Center and copy its
+  Identity Name into `packaging\AppxManifest.xml` (it is a placeholder now). Price A$1.50.
+  Listing text drafts are in the local, uncommitted `Claude outputs/` folder.
+- After the Store release, list it on awkwardsnail.com.au with Store and source links, and
+  update the project page.
+
 ## Ideas not done yet
 
-A falling sound and a level-clear jingle; perfect/good/just-made-it
-ratings; fading the power bar out as the player improves; Store packaging.
+More public-domain songs; an ARM64 package.
