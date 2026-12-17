@@ -36,9 +36,12 @@ One file, `index.html`, plain HTML/CSS/JS, no libraries or build.
 
 - **Levels** are strings in `LEVELS`: `h` = 1/2, `q` = 1/4, `e` = 1/8, spaces between
   bars. Level 5 is random (`CELLS`). Platform height `k` sets the pitch (`PENTA`).
-  Level 6 is Frère Jacques (traditional, in F, French words): `FJ`, a tune like an opened
-  one (`[ticks, midi, syllable]`), given as the level's third entry. Clearing a level moves
-  on to the next, up to the last.
+  Levels 6 to 13 are public-domain songs with their words (`SONGS`, written with `song()`:
+  bars split by `|`, notes like `q.F#4` or `hr`, one syllable per sung note, `_` for none):
+  Frère Jacques, Twinkle Twinkle, Mary Had a Little Lamb, London Bridge, Ode to Joy (German
+  words), Jingle Bells (chorus), Row Your Boat (6/8), Silent Night (3/4, first verse). Each
+  becomes a tune like an opened one, the level's third entry. Only add songs that are in the
+  public domain in Australia (words too). Clearing a level moves on to the next, up to the last.
 - **Tunes from SimpleMusic** (`fdimer/SimpleMusic`, `.smusic` JSON: notes with Dur
   W/H/Q/E/S, Dot, Rest, Step = octave*7+letter, Acc; Beats; BeatTicks, 32 = whole note).
   "Open a SimpleMusic tune…" at the end of the level list reads one (`readTune`); the last 6

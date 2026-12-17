@@ -13,7 +13,7 @@ Press Play, listen to the four-beat count-in, then tap the screen (or press Spac
 - The power bar and the snail's shell fill over the current note. Green is strong enough to reach the next platform; white is exactly on the beat.
 - Jump too early and the jump falls short. The charge is spent, so that note is lost.
 - The beat never stops. After a fall the snail comes back, faded, on the next platform.
-- Hitting 80% of the notes clears a level. There are six levels: rhythms that get harder, a random shuffle, and Frère Jacques with its words under the score, and the tempo runs from 50 to 140 bpm.
+- Hitting 80% of the notes clears a level. There are thirteen levels: rhythms that get harder, a random shuffle, then eight public-domain songs with their words under the score (Frère Jacques, Twinkle Twinkle, Mary Had a Little Lamb, London Bridge, Ode to Joy, Jingle Bells, Row Your Boat and Silent Night), and the tempo runs from 50 to 140 bpm.
 
 ## Your own tunes
 
